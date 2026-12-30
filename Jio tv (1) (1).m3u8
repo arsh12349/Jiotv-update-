@@ -1254,7 +1254,11 @@ https://allinonereborn2.online/jiotv-m3u/jtv2.mpd?id=144
 #EXTVLCOPT:http-user-agent=@allinone_reborn
 https://allinonereborn2.online/jiotv-m3u/jtv2.mpd?id=167
 
-#EXTINF:-1 tvg-name="DD National HD" group-title="Entertainment" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1 /16/DD_National_HD.png/revision/latest?cb=20190103063804" National HD https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8
+#EXTINF:-1 tvg-id="202" group-title="Entertainment" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD_National.png",DD National HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=202
+#EXTVLCOPT:http-user-agent=@allinone_reborn
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8
 
 #EXTINF:-1 tvg-id="202" group-title="Entertainment" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD_National.png",DD National
 #KODIPROP:inputstream.adaptive.license_type=clearkey
